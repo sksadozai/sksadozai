@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there 👋 I'm Sufyan Shafique
 
-<!--
-**sksadozai/sksadozai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Semester BS Computer Science Student
 
-Here are some ideas to get you started:
+I'm passionate about building practical IT infrastructure and improving my skills through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently learning:
+
+- Windows Server 2022
+- Active Directory
+- DNS
+- DHCP
+- Group Policy
+- Linux Administration
+- Networking
+- Virtualization
+- IT Support
+- Cybersecurity Fundamentals
+
+---
+
+## Current Project
+
+Enterprise Home Lab
+
+Building an enterprise lab using:
+
+- Windows Server 2022
+- Windows 11
+- Ubuntu Server
+- Kali Linux
+- Oracle VirtualBox
+
+---
+
+## Current Goal
+
+Preparing for entry-level roles in:
+
+- IT Support
+- Help Desk
+- System Administration
+
+while building a professional portfolio.
+
+---
+
+## Technologies
+
+- Windows Server
+- Linux
+- Active Directory
+- DNS
+- DHCP
+- Group Policy
+- VirtualBox
+- Git
+- GitHub
+- PowerShell
+- Bash
+
+---
+
+## Connect with me
+
+Email:
+sufyankhanacc1@gmail.com
