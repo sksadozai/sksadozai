@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Sufyan Shafique
+# Hi there 👋 I'm Sufyan Khan Sadozai
 
 🎓 Final Semester BS Computer Science Student
 
